@@ -112,7 +112,7 @@ function main(common) {
                 append_button(video_area);
             }
 
-            const shorts_area = document.body?.querySelector('ytd-reel-video-renderer yt-reel-metapanel-view-model');
+            const shorts_area = document.body?.querySelector('yt-reel-metapanel-view-model');
             if (shorts_area) {
                 append_button_shorts(shorts_area);
             }
